@@ -102,20 +102,19 @@ export default function About() {
           <div className="w-full text-left">
             <div className="space-y-4" style={{ color: textColor }}>
               <p className="leading-relaxed">
-                Hi, I'm Nam Khanh Nguyen, but most people call me Kayane or Kayn.
-                I'm a Computer Science undergraduate at the University of Illinois Chicago. My days are split between designing scalable cloud architectures and writing code that bridges systems, people, and ideas.
+                Hey, I'm Nam Khanh Nguyen, though most people know me as Kayane or Kayn. My background is in computer science at the University of Illinois Chicago, and over time I've found myself gravitating toward DevOps, cloud infrastructure, and platform engineering.
               </p>
               <p className="leading-relaxed">
-                At work, I build and automate infrastructure using Kubernetes, Terraform, and various cloud computing platforms, including AWS, GCP, and Azure, to craft CI/CD pipelines that actually make life easier.
+                I started out building software, but somewhere along the way I became just as curious about what happens after the code is written. How does it get deployed? What keeps it running? What happens when something breaks? Those are the kinds of questions I find myself spending hours trying to answer.
               </p>
               <p className="leading-relaxed">
-                At school, I explore how software design, data systems, and embedded computing connect from Arduino circuits to geospatial web apps like Bluetrace for marine microplastic monitoring. I love solving problems that sit at the intersection of disciplines, where hardware meets cloud and code meets creativity.
+                These days, I spend a lot of my time working with Linux, AWS, Terraform, Docker, Kubernetes, and CI/CD pipelines. I'm particularly interested in how infrastructure is designed, automated, and operated, from provisioning cloud resources to running microservices and figuring out why a system behaves the way it does. I've also been getting more interested in SRE, especially observability, troubleshooting, and how systems recover when things go wrong.
               </p>
               <p className="leading-relaxed">
-                Outside of code, you'll often find me behind a Fujifilm camera, capturing light and stories, or sketching project ideas in GoodNotes over a cup of coffee.
+                I'm still early in this journey, and there's plenty I haven't figured out yet. My goal is to grow into an engineer who can build reliable infrastructure, make deployments less painful, and help other developers spend more time building things instead of fighting their environments.
               </p>
               <p className="leading-relaxed">
-                This blog is where I document what I'm learning in DevOps, SRE, and life. If you're into automation, minimalism, and tech, you'll feel right at home here.
+                Outside of tech, I like taking my Fujifilm out for a walk, getting coffee, and sketching whatever project idea happens to be on my mind. This blog is where I keep notes on things I'm learning, projects I'm working on, and mistakes I've made along the way. Hopefully, something here will be useful to someone else too.
               </p>
             </div>
           </div>

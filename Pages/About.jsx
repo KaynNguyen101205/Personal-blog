@@ -30,7 +30,7 @@ export default function About() {
   const skillCategories = [
     {
       title: "Cloud & Infrastructure",
-      skills: ["AWS (EC2, EKS, S3)", "Google Cloud (GCP)", "Microsoft Azure", "Alibaba Cloud", "Terraform", "Ansible"]
+      skills: ["AWS", "Google Cloud (GCP)", "Microsoft Azure", "Alibaba Cloud", "Terraform", "Ansible"]
     },
     {
       title: "Containers & Orchestration",
@@ -43,6 +43,14 @@ export default function About() {
     {
       title: "Monitoring & DevSecOps",
       skills: ["Prometheus", "Grafana", "Trivy", "SonarQube", "OWASP Dependency-Check"]
+    },
+    {
+      title: "Systems Programming",
+      skills: ["Client-server programming in Go", "Remote procedure calls (RPC)", "Asynchronous I/O", "Log-based crash recovery"]
+    },
+    {
+      title: "Networking & Security",
+      skills: ["TCP/IP", "DNS", "Packet analysis with Scapy", "SSH honeypots", "Paramiko"]
     },
     {
       title: "Data Engineering & Search",

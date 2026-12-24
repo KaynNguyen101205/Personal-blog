@@ -28,34 +28,43 @@ export default function About() {
 
 
   const skillCategories = [
-  {
-    title: "Programming Languages",
-    skills: ["Go", "C", "C++", "Python", "Bash", "F#", "TypeScript", "R", "SQL", "Java", "JavaScript", "HTML", "CSS"]
-  },
-  {
-    title: "Containerization",
-    skills: ["Kubernetes", "Docker", "Helm"]
-  },
-  {
-    title: "CI/CD",
-    skills: ["GitHub Actions", "GitLab CI CD", "Jenkins", "Azure DevOps"]
-  },
-  {
-    title: "Infrastructure as Code",
-    skills: ["Terraform", "Ansible"]
-  },
-  {
-    title: "Cloud Computing",
-    skills: ["AWS", "Google Cloud Platform (GCP)", "Azure", "Alibaba Cloud"]
-  },
-  {
-    title: "Developer Tools",
-    skills: ["Git", "VMware", "Postman", "SonarQube", "macOS", "Linux", "IntelliJ", "JetBrains"]
-  },
-  {
-    title: "Methodologies",
-    skills: ["Agile", "Scrum", "DevOps", "Deployment", "Waterfall"]
-  }];
+    {
+      title: "Cloud & Infrastructure",
+      skills: ["AWS (EC2, EKS, S3)", "Google Cloud (GCP)", "Microsoft Azure", "Alibaba Cloud", "Terraform", "Ansible"]
+    },
+    {
+      title: "Containers & Orchestration",
+      skills: ["Docker", "Kubernetes", "Helm"]
+    },
+    {
+      title: "CI/CD & GitOps",
+      skills: ["Jenkins", "GitHub Actions", "GitLab CI/CD", "Azure DevOps", "Argo CD"]
+    },
+    {
+      title: "Monitoring & DevSecOps",
+      skills: ["Prometheus", "Grafana", "Trivy", "SonarQube", "OWASP Dependency-Check"]
+    },
+    {
+      title: "Data Engineering & Search",
+      skills: ["Apache Spark", "Graph analytics", "Entity resolution", "Vector search"]
+    },
+    {
+      title: "Programming & Scripting",
+      skills: ["Go", "Python", "Bash", "C", "C++", "Java", "SQL", "TypeScript", "JavaScript", "F#", "R"]
+    },
+    {
+      title: "Web Technologies",
+      skills: ["HTML", "CSS"]
+    },
+    {
+      title: "Systems & Developer Tools",
+      skills: ["Linux", "Git", "VMware", "Postman", "macOS", "IntelliJ IDEA"]
+    },
+    {
+      title: "Development Practices",
+      skills: ["DevOps", "Agile", "Scrum", "Waterfall"]
+    }
+  ];
 
 
   return (
